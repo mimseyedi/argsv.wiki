@@ -15,8 +15,8 @@ python3 -m pip install --upgrade argsv
 ## Table of Contents
 
 * [1. Why **argsv**?](1.-Why-argsv%3F)
-* [2. Validation Process](#validation_process)
-  * [2.1. Internal Validation](#internal_validation)
+* [2. Validation Process](2.-Validation-Process)
+  * [2.1. Internal Validation](2.-Validation-Process/internal_validation)
   * [2.2. Validation Pattern](#validation_pattern)
   * [2.3. Validation by Decorator](#validation_by_decorator)
 * [3. Validators](#validators)
