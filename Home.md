@@ -2,6 +2,14 @@
 
 **argsv** is a library for validating arguments passed to callables. With this library, you can validate arguments sent to callables in a **simpler**, more **readable**, and **well-defined** context.
 
+```python
+from argsv import argsval
+
+@argsval(b=lambda x: x != 0)
+def div(a, b):
+    return a / b
+```
+
 ## Installation
 You can use **pip** to install:
 ```
